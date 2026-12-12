@@ -17,7 +17,7 @@ Python standard library (`csv`, `datetime`, statistics computed manually), Jupyt
 
 ## Key Findings
 - Backtest MAPE is **3.41%** on the last 92 held-out days — the model tracks normal weekly/festive patterns well.
-- Next 90 days forecast to ₹0.72 Cr revenue (avg ₹0.26 Cr per month at the recent run-rate of ₹0.01 Cr/day... recent daily average).
+- Next 90 days forecast to ₹0.72 Cr revenue over 90 days; recent run-rate is ₹87,242/day (average of last 90 days).
 - Weekend uplift is the strongest single pattern: Saturday indices run ~20%+ above weekdays, so staffing/dispatch planning should follow the weekday curve, not a flat daily average.
 - October festive uplift repeats every year in the data — the month index captures it automatically, which a plain moving average would miss.
 - Limitations: no promotions, price changes, or stock-outs in the model — it is a baseline forecast, and MAPE will worsen in shock periods.
