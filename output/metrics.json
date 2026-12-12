@@ -1,0 +1,8 @@
+{
+  "backtest_days": 92,
+  "backtest_mape_pct": 3.41,
+  "train_rows": 1096,
+  "forecast_days": 90,
+  "forecast_total_revenue_inr": 7228983,
+  "avg_daily_revenue_last_90d_inr": 87242
+}
